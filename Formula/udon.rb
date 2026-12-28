@@ -1,7 +1,6 @@
 class Udon < Formula
   desc "Coding agent for the terminal, with a fleet of small agents"
   homepage "https://github.com/reyzai/udon"
-  version "0.1.0"
   license "MIT"
 
   livecheck do
