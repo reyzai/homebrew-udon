@@ -12,23 +12,23 @@ class Udon < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/reyzai/udon/releases/download/v0.2.0/udon-darwin-arm64.tar.gz"
-      sha256 "0c8cff2ec3811ec3103853e3de6e5c5d5540cfb14bc7e42d85df019548497353"
+      url "https://github.com/reyzai/udon/releases/download/v0.2.1/udon-darwin-arm64.tar.gz"
+      sha256 "5e9b485785e3c6361a5d8f0b619d930537e340976e2a167383d1a45fd2319822"
     end
     on_intel do
-      url "https://github.com/reyzai/udon/releases/download/v0.2.0/udon-darwin-x64.tar.gz"
-      sha256 "003d01a3d2100dd7dc6bd8f11fd3d78dd8b48997bf885947dfbd577d37c562f2"
+      url "https://github.com/reyzai/udon/releases/download/v0.2.1/udon-darwin-x64.tar.gz"
+      sha256 "a32e9dc5663f0d5e130642c49943569855d80351220d011fcf0fd9aec4d574a5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/reyzai/udon/releases/download/v0.2.0/udon-linux-arm64.tar.gz"
-      sha256 "9f569251690d587a207778ba12a5a885da286fcf95f1f186dbc29af5136bfed0"
+      url "https://github.com/reyzai/udon/releases/download/v0.2.1/udon-linux-arm64.tar.gz"
+      sha256 "512c7c635ee4e81e4a274ccaea053a015031774d3fe6e5ab1cd8d6bd8b8338d1"
     end
     on_intel do
-      url "https://github.com/reyzai/udon/releases/download/v0.2.0/udon-linux-x64.tar.gz"
-      sha256 "d5fa33a0e0542a4b91c92b20646778e4963cbbb582d81817daa2effbdb8d6169"
+      url "https://github.com/reyzai/udon/releases/download/v0.2.1/udon-linux-x64.tar.gz"
+      sha256 "930876c17e6a287c504e878cfd4b13c4f65753a06446d8b73390cdd0410b8696"
     end
   end
 
